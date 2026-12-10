@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seligeni · AI sales agent for your website</title>
+<meta name="description" content="Seligeni is an AI sales agent embedded in your website: it answers from your own documents, qualifies leads, sends quotes and books appointments.">
+<style>
+  :root{--bg:#0b1020;--card:#131a2e;--line:#243052;--text:#e8ecf6;--muted:#9aa6c4;--accent:#4f8cff;--accent2:#22c39a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+  .logo{font-weight:700;font-size:20px;letter-spacing:.3px}
+  .logo span{color:var(--accent)}
+  .badge{display:inline-block;font-size:13px;color:var(--accent2);border:1px solid rgba(34,195,154,.4);border-radius:999px;padding:4px 12px;margin-bottom:22px}
+  header{padding:70px 0 60px;text-align:center}
+  h1{font-size:clamp(32px,5vw,52px);line-height:1.15;margin-bottom:18px}
+  .lead{color:var(--muted);font-size:19px;max-width:680px;margin:0 auto 32px}
+  .btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-ghost{border:1px solid var(--line);margin-left:10px}
+  section{padding:56px 0}
+  h2{font-size:28px;margin-bottom:10px;text-align:center}
+  .sub{color:var(--muted);text-align:center;margin-bottom:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{font-size:17px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .icon{font-size:24px;margin-bottom:10px}
+  ol.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;color:var(--muted)}
+  ol.steps li::before{content:counter(s);display:inline-flex;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:10px}
+  ol.steps li b{display:block;color:var(--text);margin-bottom:4px}
+  .stack{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 15px;font-size:14px;color:var(--muted)}
+  .cta{background:linear-gradient(135deg,#1a2a55,#12324a);border:1px solid var(--line);border-radius:18px;padding:44px;text-align:center}
+  .cta p{color:var(--muted);margin:8px 0 24px}
+  footer{color:var(--muted);font-size:14px;text-align:center;padding:36px 0 50px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">Seligen<span>i</span></div>
+    <a class="btn btn-ghost" href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <div class="badge">In development · Early access</div>
+    <h1>An AI sales agent that knows your business</h1>
+    <p class="lead">Seligeni lives in your website as a chat widget. It answers visitors from your own documents, qualifies them, sends quotes and books appointments, and hands over to your team whenever a human is needed.</p>
+    <a class="btn btn-primary" href="#contact">Request a demo</a>
+    <a class="btn btn-ghost" href="#how">How it works</a>
+  </header>
+
+  <section>
+    <h2>What the agent does</h2>
+    <p class="sub">Built for companies that lose leads outside office hours.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">📚</div><h3>Answers from your documents</h3><p>Retrieval-augmented generation (RAG) on your catalogue, prices and FAQs, so answers stay grounded in your own content.</p></div>
+      <div class="card"><div class="icon">🎯</div><h3>Qualifies every lead</h3><p>A BANT score (Budget, Authority, Need, Timeline) with a written justification for each criterion.</p></div>
+      <div class="card"><div class="icon">🧾</div><h3>Sends quotes</h3><p>Generates a PDF quote from your catalogue, emails it, and lets the client sign it online.</p></div>
+      <div class="card"><div class="icon">📅</div><h3>Books appointments</h3><p>Checks availability and schedules visits or calls directly from the conversation.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Human takeover</h3><p>When a visitor asks for an advisor, your team is notified and can reply live in the same chat.</p></div>
+      <div class="card"><div class="icon">🛡️</div><h3>Security first</h3><p>Prompt-injection protection, strict isolation between client companies, and validated file uploads.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <p class="sub">Three steps to set it up.</p>
+    <ol class="steps">
+      <li><b>Upload your documents</b>Catalogue, price list, FAQs: they become the agent's knowledge base.</li>
+      <li><b>Add one line to your site</b>A small script embeds the chat widget on any page.</li>
+      <li><b>Follow your leads</b>The dashboard shows conversations, scores, quotes, appointments and analytics.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Under the hood</h2>
+    <p class="sub">A modern, open stack.</p>
+    <div class="stack">
+      <span class="chip">NestJS API</span><span class="chip">Next.js dashboard</span><span class="chip">PostgreSQL + pgvector</span><span class="chip">Redis / BullMQ</span><span class="chip">Any OpenAI-compatible LLM</span><span class="chip">Docker</span><span class="chip">CRM sync (HubSpot, Salesforce)</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="cta">
+      <h2>Interested in an early demo?</h2>
+      <p>Seligeni is currently in development. Get in touch to see it in action.</p>
+      <a class="btn btn-primary" href="mailto:h.elfilaliechchafiq@gmail.com?subject=Seligeni%20demo">Contact us</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Seligeni · AI sales agent · Project in development</footer>
+</div>
+</body>
+</html>
